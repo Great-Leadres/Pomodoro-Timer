@@ -2,7 +2,7 @@
 
 A focused, minimal Pomodoro timer I built as a frontend assessment. Single HTML file — no dependencies, no build step, just open and use.
 
-**Live demo:** https://Great-Leadres.github.io/pomodoro
+**Live demo:** [https://Great-Leadres.github.io/pomodoro](https://willowy-frangipane-821c18.netlify.app/)
 
 ---
 
